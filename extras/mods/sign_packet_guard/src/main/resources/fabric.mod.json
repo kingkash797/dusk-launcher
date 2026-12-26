@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "sign-packet-guard",
+  "version": "1.0.0",
+  "name": "Sign Packet Guard",
+  "description": "Ignores the server's invalid sign block-entity packet for an unloaded chunk.",
+  "environment": "client",
+  "mixins": [
+    "sign-packet-guard.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0"
+  }
+}

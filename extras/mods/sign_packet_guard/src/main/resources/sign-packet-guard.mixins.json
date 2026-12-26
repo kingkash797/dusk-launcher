@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dusk.fix",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["SignPacketGuardMixin"],
+  "client": ["SignPacketGuardMixin"]
+}
